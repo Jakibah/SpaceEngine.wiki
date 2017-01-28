@@ -25,3 +25,29 @@ The models package contains everything you need to implement 3D models into your
 
 The RawModel class is a container for the ID of a VAO and the vertex count of a model.
 This class is used in the TexturedModel class that contains a ModelTexture and a RawModel.
+
+# TexturedModel
+
+`
+
+        public class TexturedModel {
+	
+	private RawModel rawModel;
+	private ModelTexture texture;
+	
+	public TexturedModel(RawModel model, ModelTexture texture){
+		this.rawModel = model;
+		this.texture = texture;
+	}
+
+	public RawModel getRawModel() {
+		return rawModel;
+	}
+
+	public ModelTexture getTexture() {
+		return texture;
+	}
+	
+
+        }
+`
