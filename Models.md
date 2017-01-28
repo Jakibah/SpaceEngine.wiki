@@ -51,3 +51,5 @@ This class is used in the TexturedModel class that contains a ModelTexture and a
 
         }
 `
+The TexturedModel class is a container that contains a RawModel and a ModelTexture. TexturedModels can be drawn by the 
+render method in the Render class. 
