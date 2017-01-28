@@ -51,5 +51,5 @@ This class is used in the [TexturedModel](https://github.com/Jakibah/SpaceEngine
 
         }
 `
-The TexturedModel class is a container that contains a RawModel and a ModelTexture. TexturedModels can be drawn by the 
+The TexturedModel class is a container that contains a [RawModel](https://github.com/Jakibah/SpaceEngine/wiki/Models#rawmodel) and a ModelTexture. TexturedModels can be drawn by the 
 render method in the Render class. 
