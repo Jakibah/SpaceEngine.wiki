@@ -3,7 +3,7 @@ The models package contains everything you need to implement 3D models into your
 
 # RawModel
 
-`public class RawModel {
+       `public class RawModel {
 	
 	private int vaoID;
 	private int vertexCount;
@@ -21,4 +21,4 @@ The models package contains everything you need to implement 3D models into your
 		return vertexCount;
 	}
 
-}`
+        }`
