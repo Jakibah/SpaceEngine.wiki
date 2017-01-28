@@ -24,7 +24,7 @@ The models package contains everything you need to implement 3D models into your
         }`
 
 The RawModel class is a container for the ID of a VAO and the vertex count of a model.
-This class is used in the TexturedModel class that contains a ModelTexture and a RawModel.
+This class is used in the [https://github.com/Jakibah/SpaceEngine/wiki/Models#texturedmodel](TexturedModel) class that contains a ModelTexture and a RawModel.
 
 # TexturedModel
 
